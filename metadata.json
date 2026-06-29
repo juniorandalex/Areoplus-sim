@@ -1,0 +1,6 @@
+{
+  "name": "AeroPlus Sim",
+  "description": "An immersive, responsive flight simulator game set in real places. Supports keyboard/mouse and virtual yoke mobile controls, weather customizer, artificial horizon HUD, toilet breaks, lights control, and an virtual co-pilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
